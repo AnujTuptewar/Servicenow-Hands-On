@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9e82d621c3a583d056575c65e40131e1" label="github dmeo" max_length="40" name="x_1831599_servic_0_github_dmeo" type="collection">
+        <element label="age" max_length="40" name="age" type="string"/>
         <element label="date" max_length="40" name="date" type="calendar_date_time"/>
         <element label="Name" max_length="40" name="name" type="string"/>
     </element>
