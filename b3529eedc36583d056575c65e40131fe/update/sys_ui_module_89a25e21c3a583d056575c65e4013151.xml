@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="github dmeo">c9a25e21c3a583d056575c65e401314d</application>
+        <filter/>
+        <name>github dmeos</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_1831599_servic_0.github_dmeo_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 05:18:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>89a25e21c3a583d056575c65e4013151</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>github dmeos</sys_name>
+        <sys_package display_value="Servicenow Github Interation" source="x_1831599_servic_0">b3529eedc36583d056575c65e40131fe</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Servicenow Github Interation">b3529eedc36583d056575c65e40131fe</sys_scope>
+        <sys_update_name>sys_ui_module_89a25e21c3a583d056575c65e4013151</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:18:03</sys_updated_on>
+        <table>x_1831599_servic_0_github_dmeo</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 05:18:03</sys_created_on>
+        <sys_id>19a25e21c3a583d056575c65e401319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1831599_servic_0_github_dmeo.x_1831599_servic_0.github_dmeo_user</sys_name>
+        <sys_package display_value="Servicenow Github Interation" source="x_1831599_servic_0">b3529eedc36583d056575c65e40131fe</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Servicenow Github Interation">b3529eedc36583d056575c65e40131fe</sys_scope>
+        <sys_security_acl display_value="x_1831599_servic_0_github_dmeo">4da25e21c3a583d056575c65e401317b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_19a25e21c3a583d056575c65e401319e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:18:03</sys_updated_on>
+        <sys_user_role display_value="x_1831599_servic_0.github_dmeo_user" name="x_1831599_servic_0.github_dmeo_user">f0a21e21c3a583d056575c65e401317c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
